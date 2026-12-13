@@ -1,0 +1,1 @@
+Gtk-Message: 09:14:18.233: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
