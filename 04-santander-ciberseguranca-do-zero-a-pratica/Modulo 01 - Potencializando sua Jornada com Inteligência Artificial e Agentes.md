@@ -1,3 +1,5 @@
+# Inteligência Artificial: Fundamentos, Ferramentas e Engenharia de Prompts
+
 ## Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes
 
 ## 1. Como a Inteligência Artificial nasceu
@@ -120,13 +122,13 @@ As IAs generativas representam um avanço importante porque permitem não só an
 
 Quando falamos em usar IA, quase sempre pensamos em abrir um chat e fazer uma pergunta. Mas essa é só uma das formas de usar a tecnologia. Dependendo da ferramenta, a IA pode ficar ao nosso lado enquanto trabalhamos ou até receber uma tarefa e executá-la sozinha.
 
-Este módulo usa como base o repositório do GitHub (https://github.com/digitalinnovationone potencializando-estudos-carreira-com-ia), que divide essas formas de uso em três níveis, cada um com mais autonomia que o anterior: **chatbots**, **copilotos** e **agentes**.
+Essas formas de uso se dividem em três níveis, cada um com mais autonomia que o anterior: **chatbots**, **copilotos** e **agentes**.
 
 Uma forma de entender a diferença é pensar em três situações do dia a dia. O chatbot é como consultar um especialista: eu pergunto e ele responde. O copiloto é como ter um colega de trabalho ao lado, que vê o que estou fazendo e sugere melhorias. O agente é como entregar uma tarefa para alguém de confiança: explico o que preciso e ele resolve.
 
-Para colocar tudo isso em prática, o módulo propõe construir um plano de estudos pessoal passando pelos três níveis, um depois do outro. O resultado de cada nível vira o ponto de partida do seguinte.
+Para colocar tudo isso em prática, construo um plano de estudos pessoal passando pelos três níveis, um depois do outro. O resultado de cada nível vira o ponto de partida do seguinte.
 
-O repositório também faz um aviso importante: o mundo da IA muda muito rápido, e ferramentas surgem e desaparecem o tempo todo. Por isso, o mais útil é entender o conceito por trás de cada nível, porque é ele que ajuda a escolher a próxima ferramenta.
+Vale um aviso importante: o mundo da IA muda muito rápido, e ferramentas surgem e desaparecem o tempo todo. Por isso, o mais útil é entender o conceito por trás de cada nível, porque é ele que ajuda a escolher a próxima ferramenta.
 
 ### Conclusão
 
@@ -140,7 +142,7 @@ O chatbot funciona como um consultor disponível 24 horas por dia. Eu descrevo m
 
 ### Na prática
 
-A primeira etapa do plano de estudos é conversar com um chatbot para descobrir uma área de tecnologia que combine comigo. O prompt do repositório conta minha situação (que quero entrar na área, quanto tempo tenho por dia para estudar e qual é o meu background) e pede a resposta em um formato definido: três áreas em ordem de afinidade, uma sugestão final com o motivo e cinco tópicos iniciais para estudar. Também pede uma linguagem simples, como numa conversa com um amigo.
+A primeira etapa do plano de estudos é conversar com um chatbot para descobrir uma área de tecnologia que combine comigo. O prompt conta minha situação (que quero entrar na área, quanto tempo tenho por dia para estudar e qual é o meu background) e pede a resposta em um formato definido: três áreas em ordem de afinidade, uma sugestão final com o motivo e cinco tópicos iniciais para estudar. Também pede uma linguagem simples, como numa conversa com um amigo.
 
 Repare que o prompt não pergunta apenas "qual área de tecnologia devo escolher?". Ele dá contexto e diz como a resposta deve vir, e isso faz diferença no resultado. No final, copio a resposta para um bloco de notas, porque a área escolhida e os cinco tópicos serão usados na próxima etapa.
 
@@ -174,7 +176,7 @@ O agente é o nível com mais autonomia. Em vez de apenas responder a uma pergun
 
 ### Na prática
 
-A última etapa é transformar o plano de estudos em um workspace real no computador. Primeiro crio uma pasta vazia e abro o agente (o repositório usa o Google Antigravity) apontando para ela. Depois entrego o conteúdo do documento e peço que ele crie um README com o resumo do plano, um arquivo de cronograma semanal, uma pasta de anotações com um modelo de semana para duplicar e um arquivo com os recursos separados por semana.
+A última etapa é transformar o plano de estudos em um workspace real no computador. Primeiro crio uma pasta vazia e abro o agente (usei o Google Antigravity) apontando para ela. Depois entrego o conteúdo do documento e peço que ele crie um README com o resumo do plano, um arquivo de cronograma semanal, uma pasta de anotações com um modelo de semana para duplicar e um arquivo com os recursos separados por semana.
 
 O prompt também pede que o agente explique a estrutura antes de criar os arquivos. Assim consigo entender o que ele pretende fazer antes de executar.
 
@@ -190,7 +192,7 @@ Mesmo executando a tarefa sozinho, o agente não tira a minha responsabilidade. 
 
 Olhando a prática inteira, o caminho fica claro. Comecei com a vontade de aprender, conversei com um chatbot para decidir a área, escrevi com um copiloto para estruturar o plano e entreguei a um agente a criação do workspace. No final, tenho um plano de estudos organizado em arquivos e pronto para ser seguido.
 
-O repositório também lista ferramentas para cada nível, mas deixa claro que a escolha importa menos do que entender o conceito. Entre os chatbots aparecem ChatGPT, Claude, Microsoft Copilot e Gemini. Entre os copilotos, Google Docs com Gemini, Microsoft Word com Copilot, Notion AI e GitHub Copilot, que é voltado a quem programa dentro de uma IDE como o VSCode. Entre os agentes, Google Antigravity, OpenCode, OpenClaw, Claude Code e Cursor, além do Ollama, que permite testar modelos locais junto com qualquer um deles.
+Há ferramentas para cada nível, mas a escolha importa menos do que entender o conceito. Entre os chatbots aparecem ChatGPT, Claude, Microsoft Copilot e Gemini. Entre os copilotos, Google Docs com Gemini, Microsoft Word com Copilot, Notion AI e GitHub Copilot, que é voltado a quem programa dentro de uma IDE como o VSCode. Entre os agentes, Google Antigravity, OpenCode, OpenClaw, Claude Code e Cursor, além do Ollama, que permite testar modelos locais junto com qualquer um deles.
 
 Vale lembrar que muitas dessas ferramentas podem atuar como copiloto ou como agente, dependendo de como são usadas. A fronteira entre os dois níveis está cada vez mais fluida.
 
@@ -198,17 +200,17 @@ Vale lembrar que muitas dessas ferramentas podem atuar como copiloto ou como age
 
 Os três níveis se complementam: o chatbot ajuda a decidir, o copiloto ajuda a estruturar e o agente ajuda a executar. As ferramentas vão mudar, mas saber reconhecer o nível de autonomia de cada uma continua útil.
 
-# Introdução à Engenharia de Prompts
+## Introdução à Engenharia de Prompts
 
 ## 1. Como os modelos de linguagem "entendem" um prompt
 
 Os Modelos de Linguagem de Grande Escala (LLMs) são treinados com enormes volumes de texto, mas não entendem a linguagem como uma pessoa. O que eles fazem é calcular probabilidades com base nos padrões aprendidos no treinamento. A base disso é a arquitetura Transformer, apresentada no artigo "Attention Is All You Need" (Vaswani et al., 2017). Ela usa mecanismos de atenção para avaliar cada palavra em relação a todas as outras do texto, em vez de ler de forma estritamente linear como os modelos anteriores faziam. Por isso o modelo capta melhor o contexto do prompt e responde de forma mais coerente.
 
-O curso usa a analogia de um editor experiente. Na frase "Ana pegou o livro porque achou interessante", ele não lê só palavra por palavra: volta ao texto para saber quem é Ana e por que o livro seria interessante. A atenção do Transformer faz algo parecido, destacando automaticamente os trechos mais relevantes para cada parte da frase.
+Uma boa analogia é a de um editor experiente. Na frase "Ana pegou o livro porque achou interessante", ele não lê só palavra por palavra: volta ao texto para saber quem é Ana e por que o livro seria interessante. A atenção do Transformer faz algo parecido, destacando automaticamente os trechos mais relevantes para cada parte da frase.
 
-Antes de tudo isso, o prompt é quebrado em tokens, que podem ser palavras, pedaços de palavras ou até caracteres. No exemplo do curso, a frase "A DIO é a primeira plataforma Open Education brasileira dedicada a tornar o conhecimento em tecnologias exponenciais acessível a todos." virou 24 tokens no Tokenizer da OpenAI, com os modelos GPT-4 e GPT-4 Mini. Os tokens são convertidos em embeddings, que são representações vetoriais do significado, e passam pelas camadas do Transformer. No fim, o modelo gera uma distribuição de probabilidade para o próximo token e repete o processo até completar a resposta.
+Antes de tudo isso, o prompt é quebrado em tokens, que podem ser palavras, pedaços de palavras ou até caracteres. Em um teste, uma frase de pouco mais de 20 palavras virou 24 tokens no Tokenizer da OpenAI, com os modelos GPT-4 e GPT-4 Mini. Os tokens são convertidos em embeddings, que são representações vetoriais do significado, e passam pelas camadas do Transformer. No fim, o modelo gera uma distribuição de probabilidade para o próximo token e repete o processo até completar a resposta.
 
-Sobre memória, em geral o modelo não guarda nada entre interações. Dentro de uma conversa ele mantém o contexto pela janela de contexto, que é o limite de tokens que consegue processar ao mesmo tempo. Quando esse limite é atingido, os tokens mais antigos são descartados para abrir espaço aos novos. A analogia do curso é a lousa de uma sala de aula: o espaço é limitado, então o professor apaga o que escreveu primeiro para continuar escrevendo.
+Sobre memória, em geral o modelo não guarda nada entre interações. Dentro de uma conversa ele mantém o contexto pela janela de contexto, que é o limite de tokens que consegue processar ao mesmo tempo. Quando esse limite é atingido, os tokens mais antigos são descartados para abrir espaço aos novos. Uma analogia útil é a lousa de uma sala de aula: o espaço é limitado, então o professor apaga o que escreveu primeiro para continuar escrevendo.
 
 O exemplo mostra isso na prática. Perguntar "Em poucas palavras, o que é Aliança?" gera uma resposta genérica, sobre acordo entre partes. Depois de perguntar "O que é Azeroth?", repetir a pergunta sobre a Aliança faz o modelo responder que é uma das duas principais facções de World of Warcraft, porque a conversa anterior ainda está na janela de contexto. Se a conversa passar do limite, o começo se perde, e os pontos importantes precisam ser reforçados.
 
@@ -216,7 +218,7 @@ Ferramentas como o ChatGPT também oferecem personalização, com memória e ins
 
 ## 2. Elementos essenciais de um bom prompt
 
-O curso divide um bom prompt em cinco elementos e usa como exemplo a criação de uma história para uma campanha de RPG de mesa.
+Um bom prompt pode ser dividido em cinco elementos, usando como exemplo a criação de uma história para uma campanha de RPG de mesa.
 
 A instrução é a tarefa em si, dita de forma direta e sem ambiguidade. O contexto traz as informações que ajudam o modelo a entender a situação: no exemplo, uma maldição que impede qualquer um de sair da cidade, moradores desaparecendo, sombras ganhando vida e jogadores que chegaram pouco antes em busca de tesouros. Os exemplos orientam o formato ou o estilo esperado, como sugerir que a história comece com um ataque de sombras e leve a uma taberna onde um contador de histórias fala de uma relíquia perdida. Os dados de entrada são o material específico a ser trabalhado, aqui os personagens do grupo e o vilão encapuzado. O formato da saída define o que se espera da resposta, como o tamanho e a estrutura.
 
@@ -240,7 +242,7 @@ Com tudo isso, o modelo devolveu uma história passada na cidade de Nocturnis, c
 
 A IA já estava presente no cotidiano em recomendações personalizadas e assistentes virtuais, mas a possibilidade de conversar com ela de forma natural facilitou o uso por qualquer pessoa e levou as aplicações para além da área de tecnologia. Hoje ela aparece em atendimento ao cliente, criação de conteúdo, automação de tarefas e até nas áreas jurídica e financeira. Isso torna a engenharia de prompts uma habilidade cada vez mais útil.
 
-O curso traz dois exemplos de uso pessoal e profissional. O primeiro é o planejamento de metas pessoais: um plano de desenvolvimento de 6 meses em escultura em biscuit, com 5 horas semanais disponíveis e R$ 150,00 por mês, pedindo metas específicas e mensuráveis, recursos de aprendizado dentro do orçamento, cronograma semanal, métricas de acompanhamento e possíveis obstáculos com estratégias para superá-los.
+Dois exemplos de uso pessoal e profissional. O primeiro é o planejamento de metas pessoais: um plano de desenvolvimento de 6 meses em escultura em biscuit, com 5 horas semanais disponíveis e R$ 150,00 por mês, pedindo metas específicas e mensuráveis, recursos de aprendizado dentro do orçamento, cronograma semanal, métricas de acompanhamento e possíveis obstáculos com estratégias para superá-los.
 
 O segundo é a preparação para entrevistas de emprego, com uma simulação para o cargo de Arquiteto Pleno. O prompt informa o perfil do candidato, a descrição da vaga, a empresa e o nível de senioridade, e organiza a conversa em passos: o modelo faz uma pergunta, o usuário responde, o modelo dá um feedback detalhado (o que foi bom, o que pode melhorar, sugestões com exemplos e dicas de desempenho) e segue com uma pergunta por vez.
 

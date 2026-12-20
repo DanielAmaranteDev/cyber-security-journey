@@ -11,7 +11,8 @@ A ideia é manter tudo organizado para poder consultar depois e também acompanh
 - 01-fundamentos
 - 02-tryhackme
 - 03-bandit-challenge
-  
+- 04-santander-ciberseguranca-do-zero-a-pratica (Bootcamp Santander — Cibersegurança do Zero à Prática)
+
 ## Laboratórios
 
 ### OverTheWire — Bandit
